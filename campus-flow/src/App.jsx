@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom";
 import Layout from "./components/Layout";
 import NotFound from "./pages/NotFound";
-
+import  Dashboard from "./pages/Dashboard";
 function ComingSoon({ title }) {
   return (
     <div>
@@ -15,7 +15,7 @@ export default function App() {
   return (
     <Routes>
       <Route element={<Layout />}>
-        <Route path="/" element={<ComingSoon title="Dashboard" />} />
+        <Route path="/" element={<Dashboard />} />
         <Route path="/courses" element={<ComingSoon title="Courses" />} />
         <Route path="/courses/:id" element={<ComingSoon title="Course details" />} />
         <Route path="/tasks" element={<ComingSoon title="Tasks" />} />
