@@ -4,6 +4,8 @@ import { useData } from "../context/DataContext";
 import ConfirmModal from "../components/ConfirmModal";
 import { priorities, statuses } from "../utils";
 import TaskTable from "../components/TaskTable";
+import TaskForm from "../components/TaskForm";
+const priorityOrder = { high: 0, medium: 1, low: 2 };
 export default function Tasks() {
   const { tasks, courses, deleteTask } = useData();
   const [searchParams] = useSearchParams();
@@ -65,6 +67,7 @@ export default function Tasks() {
         <button onClick={clearFilters}>Clear</button>
       </div>
       <TaskTable tasks={filtered} onEdit={setEditing} onDelete={setDeleting} />
+      {editing && <TaskForm task={editing.id ? editing : null} onClose={() => setEditing(null)} />}
       {deleting && (
         <ConfirmModal
           text={`Delete "${deleting.title}"?`}
