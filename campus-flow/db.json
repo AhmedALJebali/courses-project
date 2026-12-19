@@ -34,11 +34,11 @@
       "id": 1,
       "title": "Campus Flow frontend",
       "description": "Finish the React project and push to GitHub.",
-      "courseId": 1,
-      "dueDate": "2026-12-20",
+      "courseId": 4,
+      "dueDate": "2026-12-03",
       "priority": "high",
-      "status": "in-progress",
-      "updatedAt": "2026-12-18T20:10:00.000Z"
+      "status": "completed",
+      "updatedAt": "2026-12-19T19:08:18.756Z"
     },
     {
       "id": 2,
