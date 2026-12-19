@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { useData } from "../context/DataContext";
 import ConfirmModal from "../components/ConfirmModal";
 import { formatDate, priorities, statuses } from "../utils";
-
+import TaskForm from "../components/TaskForm";
 export default function TaskDetails() {
   const { id } = useParams();
   const navigate = useNavigate();
@@ -58,7 +58,7 @@ export default function TaskDetails() {
         </p>
         <p className="muted">Last updated {formatDate(task.updatedAt)}</p>
       </div>
-
+      {showEdit && <TaskForm task={task} onClose={() => setShowEdit(false)} />}
       {showDelete && (
         <ConfirmModal
           text={`Delete "${task.title}"?`}
