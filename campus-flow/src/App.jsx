@@ -7,14 +7,6 @@ import Courses from "./pages/Courses";
 import CourseDetails from "./pages/CourseDetails";
 import Tasks from "./pages/Tasks";
 import TaskDetails from "./pages/TaskDetails";
-function ComingSoon({ title }) {
-  return (
-    <div>
-      <h2>{title}</h2>
-      <p className="muted">Coming soon.</p>
-    </div>
-  );
-}
 
 export default function App() {
   return (
