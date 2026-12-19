@@ -1,22 +1,22 @@
 
 :root {
-  --bg: #F7F5F0;
-  --card: #FFFFFF;
-  --text: #35332F;
-  --muted: #89847B;
-  --border: #E8E3DA;
-  --primary: #8B7355;
-  --danger: #C45D4A;
+  --bg: #f2f2f2;
+  --card: #fff;
+  --text: #222;
+  --muted: #777;
+  --border: #ddd;
+  --primary: #3a6ea5;
+  --danger: #d9534f;
 }
 
 [data-theme="dark"] {
-  --bg: #242321;
-  --card: #302E2A;
-  --text: #F1EDE5;
-  --muted: #AAA398;
-  --border: #454139;
-  --primary: #C6A77B;
-  --danger: #E78370;
+  --bg: #1e1e1e;
+  --card: #2a2a2a;
+  --text: #eee;
+  --muted: #999;
+  --border: #3c3c3c;
+  --primary: #5b8fd1;
+  --danger: #e06c66;
 }
 
 * { box-sizing: border-box; }

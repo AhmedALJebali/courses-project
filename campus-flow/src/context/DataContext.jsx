@@ -25,7 +25,7 @@ export function DataProvider({ children }) {
       setTasks(tasksRes.data);
       setProfile(profileRes.data);
     } catch {
-      setError("Couldn't load data. Is the server running? (npm run server)");
+      setError("Failed to load data");
     }
     setLoading(false);
   }
