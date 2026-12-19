@@ -15,13 +15,6 @@
       "description": "Supervised and unsupervised learning basics."
     },
     {
-      "id": 3,
-      "name": "Operating Systems",
-      "code": "CS304",
-      "instructor": "Dr. Tarek Fouad",
-      "description": "Processes, scheduling, memory and file systems."
-    },
-    {
       "id": 4,
       "name": "Software Engineering",
       "code": "CS320",
@@ -69,26 +62,6 @@
       "priority": "low",
       "status": "completed",
       "updatedAt": "2026-12-16T09:00:00.000Z"
-    },
-    {
-      "id": 5,
-      "title": "Scheduling lab",
-      "description": "Simulate FCFS, SJF and Round Robin.",
-      "courseId": 3,
-      "dueDate": "2026-12-26",
-      "priority": "medium",
-      "status": "in-progress",
-      "updatedAt": "2026-12-18T11:45:00.000Z"
-    },
-    {
-      "id": 6,
-      "title": "Midterm revision",
-      "description": "Revise memory management slides.",
-      "courseId": 3,
-      "dueDate": "2027-01-04",
-      "priority": "high",
-      "status": "todo",
-      "updatedAt": "2026-12-12T18:00:00.000Z"
     },
     {
       "id": 7,

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useData } from "../context/DataContext";
 import ConfirmModal from "../components/ConfirmModal";
-
+import CourseForm from "../components/CourseForm";
 export default function Courses() {
   const { courses, tasks, deleteCourse } = useData();
   const [editing, setEditing] = useState(null);
@@ -31,6 +31,7 @@ export default function Courses() {
           </div>
         ))}
       </div>
+      {editing && <CourseForm course={editing.id ? editing : null} onClose={() => setEditing(null)} />}
       {deleting && (
         <ConfirmModal
           text={`Delete "${deleting.name}" and all its tasks?`}
