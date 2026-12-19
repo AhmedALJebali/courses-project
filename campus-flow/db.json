@@ -1,0 +1,24 @@
+{
+  "courses": [
+    { "id": 1, "name": "Human Computer Interaction", "code": "CS312", "instructor": "Dr. Mona Adel", "description": "Usability, user research and interface design." },
+    { "id": 2, "name": "Machine Learning", "code": "CS341", "instructor": "Dr. Nesma Mahmoud", "description": "Supervised and unsupervised learning basics." },
+    { "id": 3, "name": "Operating Systems", "code": "CS304", "instructor": "Dr. Tarek Fouad", "description": "Processes, scheduling, memory and file systems." },
+    { "id": 4, "name": "Software Engineering", "code": "CS320", "instructor": "Dr. Hany Saleh", "description": "Requirements, design, testing and project management." }
+  ],
+  "tasks": [
+    { "id": 1, "title": "Campus Flow frontend", "description": "Finish the React project and push to GitHub.", "courseId": 1, "dueDate": "2026-12-20", "priority": "high", "status": "in-progress", "updatedAt": "2026-12-18T20:10:00.000Z" },
+    { "id": 2, "title": "Usability test report", "description": "Test the app with 5 students and write the findings.", "courseId": 1, "dueDate": "2026-12-28", "priority": "medium", "status": "todo", "updatedAt": "2026-12-15T10:00:00.000Z" },
+    { "id": 3, "title": "Linear regression assignment", "description": "Implement gradient descent from scratch.", "courseId": 2, "dueDate": "2026-12-23", "priority": "high", "status": "todo", "updatedAt": "2026-12-17T14:30:00.000Z" },
+    { "id": 4, "title": "Read chapter 4", "description": "Decision trees and random forests.", "courseId": 2, "dueDate": "2026-12-21", "priority": "low", "status": "completed", "updatedAt": "2026-12-16T09:00:00.000Z" },
+    { "id": 5, "title": "Scheduling lab", "description": "Simulate FCFS, SJF and Round Robin.", "courseId": 3, "dueDate": "2026-12-26", "priority": "medium", "status": "in-progress", "updatedAt": "2026-12-18T11:45:00.000Z" },
+    { "id": 6, "title": "Midterm revision", "description": "Revise memory management slides.", "courseId": 3, "dueDate": "2027-01-04", "priority": "high", "status": "todo", "updatedAt": "2026-12-12T18:00:00.000Z" },
+    { "id": 7, "title": "SRS document", "description": "Write the requirements document for the team project.", "courseId": 4, "dueDate": "2026-12-30", "priority": "medium", "status": "todo", "updatedAt": "2026-12-14T16:20:00.000Z" },
+    { "id": 8, "title": "UML diagrams", "description": "Use case and class diagrams.", "courseId": 4, "dueDate": "2026-12-18", "priority": "low", "status": "completed", "updatedAt": "2026-12-17T22:00:00.000Z" }
+  ],
+  "profile": {
+    "name": "Ahmed Al-Jebali",
+    "email": "ahmedaljebalii@gmail.com",
+    "university": "Menoufia University",
+    "bio": "Computer Science student."
+  }
+}
