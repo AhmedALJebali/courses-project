@@ -5,6 +5,7 @@ import  Dashboard from "./pages/Dashboard";
 import Profile from "./pages/Profile";
 import Courses from "./pages/Courses";
 import CourseDetails from "./pages/CourseDetails";
+import Tasks from "./pages/Tasks";
 function ComingSoon({ title }) {
   return (
     <div>
@@ -21,7 +22,7 @@ export default function App() {
         <Route path="/" element={<Dashboard />} />
         <Route path="/courses" element={<Courses />} />
         <Route path="/courses/:id" element={<CourseDetails />} />
-        <Route path="/tasks" element={<ComingSoon title="Tasks" />} />
+        <Route path="/tasks" element={<Tasks />} />
         <Route path="/tasks/:id" element={<ComingSoon title="Task details" />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="*" element={<NotFound />} />
