@@ -1,13 +1,3 @@
-import { useState } from 'react'
-
-function App() {
-  const [count, setCount] = useState(0)
-
-  return (
-    <>
-
-    </>
-  )
+export default function App() {
+  return <h1>Campus Flow</h1>;
 }
-
-export default App
