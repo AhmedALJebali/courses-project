@@ -1,21 +1,22 @@
+
 :root {
-  --bg: #f5f6fa;
-  --card: #ffffff;
-  --text: #1f2330;
-  --muted: #6b7080;
-  --border: #e2e4ec;
-  --primary: #4f46e5;
-  --danger: #dc2626;
+  --bg: #F7F5F0;
+  --card: #FFFFFF;
+  --text: #35332F;
+  --muted: #89847B;
+  --border: #E8E3DA;
+  --primary: #8B7355;
+  --danger: #C45D4A;
 }
 
 [data-theme="dark"] {
-  --bg: #15171e;
-  --card: #1f222b;
-  --text: #e8e9ee;
-  --muted: #9a9fb0;
-  --border: #33374a;
-  --primary: #818cf8;
-  --danger: #f87171;
+  --bg: #242321;
+  --card: #302E2A;
+  --text: #F1EDE5;
+  --muted: #AAA398;
+  --border: #454139;
+  --primary: #C6A77B;
+  --danger: #E78370;
 }
 
 * { box-sizing: border-box; }
@@ -116,14 +117,14 @@ table {
 th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
 
 .badge { padding: 2px 10px; border-radius: 20px; font-size: 13px; color: white; }
-.badge.low { background: #16a34a; }
-.badge.medium { background: #d97706; }
-.badge.high { background: #dc2626; }
+.badge.low { background: #71866A; }
+.badge.medium { background: #C18A4A; }
+.badge.high { background: #C45D4A; }
 
 .overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(35, 32, 27, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -145,7 +146,7 @@ label.inline { margin-right: 16px; }
   padding: 10px 16px;
   border-radius: 8px;
   color: white;
-  background: #16a34a;
+  background: #71866A;
 }
 .toast.error { background: var(--danger); }
 
