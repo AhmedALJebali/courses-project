@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { useData } from "../context/DataContext";
 import CourseForm from "../components/CourseForm";
+import TaskForm from "../components/TaskForm";
+import TaskTable from "../components/TaskTable";
 import ConfirmModal from "../components/ConfirmModal";
 
 export default function CourseDetails() {
@@ -50,6 +52,7 @@ export default function CourseDetails() {
         <button className="primary" onClick={() => setTaskForm({})}>+ Add task</button>
       </div>
 
+      <TaskTable tasks={courseTasks} onEdit={setTaskForm} onDelete={setTaskToDelete} />
 
       {showEdit && <CourseForm course={course} onClose={() => setShowEdit(false)} />}
       {showDelete && (
@@ -62,7 +65,9 @@ export default function CourseDetails() {
           onClose={() => setShowDelete(false)}
         />
       )}
-
+      {taskForm && (
+        <TaskForm task={taskForm.id ? taskForm : null} courseId={course.id} onClose={() => setTaskForm(null)} />
+      )}
       {taskToDelete && (
         <ConfirmModal
           text={`Delete "${taskToDelete.title}"?`}
