@@ -3,6 +3,8 @@ import Layout from "./components/Layout";
 import NotFound from "./pages/NotFound";
 import  Dashboard from "./pages/Dashboard";
 import Profile from "./pages/Profile";
+import Courses from "./pages/Courses";
+import CourseDetails from "./pages/CourseDetails";
 function ComingSoon({ title }) {
   return (
     <div>
@@ -17,8 +19,8 @@ export default function App() {
     <Routes>
       <Route element={<Layout />}>
         <Route path="/" element={<Dashboard />} />
-        <Route path="/courses" element={<ComingSoon title="Courses" />} />
-        <Route path="/courses/:id" element={<ComingSoon title="Course details" />} />
+        <Route path="/courses" element={<Courses />} />
+        <Route path="/courses/:id" element={<CourseDetails />} />
         <Route path="/tasks" element={<ComingSoon title="Tasks" />} />
         <Route path="/tasks/:id" element={<ComingSoon title="Task details" />} />
         <Route path="/profile" element={<Profile />} />
