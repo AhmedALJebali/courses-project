@@ -3,7 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import { useData } from "../context/DataContext";
 import ConfirmModal from "../components/ConfirmModal";
 import { priorities, statuses } from "../utils";
-
+import TaskTable from "../components/TaskTable";
 export default function Tasks() {
   const { tasks, courses, deleteTask } = useData();
   const [searchParams] = useSearchParams();
@@ -20,6 +20,16 @@ export default function Tasks() {
     setPriority("");
     setCourse("");
   }
+  const filtered = tasks
+  .filter((t) => t.title.toLowerCase().includes(search.toLowerCase()))
+  .filter((t) => !status || t.status === status)
+  .filter((t) => !priority || t.priority === priority)
+  .filter((t) => !course || String(t.courseId) === course)
+  .sort((a, b) =>
+    sortBy === "priority"
+      ? priorityOrder[a.priority] - priorityOrder[b.priority]
+      : a.dueDate.localeCompare(b.dueDate)
+  );
 
   return (
     <div>
@@ -54,7 +64,7 @@ export default function Tasks() {
         </select>
         <button onClick={clearFilters}>Clear</button>
       </div>
-
+      <TaskTable tasks={filtered} onEdit={setEditing} onDelete={setDeleting} />
       {deleting && (
         <ConfirmModal
           text={`Delete "${deleting.title}"?`}
