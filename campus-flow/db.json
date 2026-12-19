@@ -27,6 +27,13 @@
       "code": "CS320",
       "instructor": "Dr. Hany Saleh",
       "description": "Requirements, design, testing and project management."
+    },
+    {
+      "name": "Ahmed AlJebali",
+      "code": "ad",
+      "instructor": "daad",
+      "description": "adad",
+      "id": 5
     }
   ],
   "tasks": [
@@ -112,8 +119,8 @@
     }
   ],
   "profile": {
-    "name": "Ahmed Al-Jebali",
-    "email": "a7a@gmail.com",
+    "name": "AL-Jebali",
+    "email": "ahmedhomzabdelrahman@g.com",
     "university": "Menoufia University",
     "bio": "Computer Science student."
   }
